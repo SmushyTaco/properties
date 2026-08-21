@@ -1,0 +1,21 @@
+[versions]
+##########################################################################
+# Plugins
+# Check this on https://github.com/Kotlin/dokka/releases/latest/
+dokka = "2.2.0"
+# Check this on https://plugins.gradle.org/plugin/dev.yumi.gradle.licenser/
+yumiGradleLicenser = "4.0.0"
+# Check this on https://plugins.gradle.org/plugin/com.gradle.plugin-publish/
+gradlePluginPublish = "2.1.1"
+##########################################################################
+# Java Configuration
+# The Java version the JDK will be for compiling and running code.
+java = "25"
+# The Java version the JDK will be for running Gradle.
+gradleJava = "25"
+##########################################################################
+
+[plugins]
+dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
+yumiGradleLicenser = { id = "dev.yumi.gradle.licenser", version.ref = "yumiGradleLicenser" }
+gradlePluginPublish = { id = "com.gradle.plugin-publish", version.ref = "gradlePluginPublish" }
