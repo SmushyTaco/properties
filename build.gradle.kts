@@ -5,7 +5,6 @@ plugins {
     `java-gradle-plugin`
     `kotlin-dsl`
     `maven-publish`
-    embeddedKotlin("jvm")
     alias(libs.plugins.dokka)
     alias(libs.plugins.yumiGradleLicenser)
     alias(libs.plugins.gradlePluginPublish)
@@ -28,9 +27,6 @@ repositories {
     gradlePluginPortal()
 }
 dependencies {
-    implementation(platform(embeddedKotlin("bom")))
-    implementation(embeddedKotlin("gradle-plugin"))
-    implementation(embeddedKotlin("stdlib"))
     testImplementation(gradleTestKit())
     testImplementation(kotlin("test"))
 }

@@ -13,7 +13,7 @@ For `build.gradle.kts`:
 
 ```kotlin
 plugins {
-    id("com.smushytaco.properties") version "1.0.0"
+    id("com.smushytaco.properties") version "1.0.1"
 }
 
 val apiKey = props.fetch("API_KEY").get()
@@ -47,7 +47,7 @@ Need values from `settings.gradle.kts` instead?
 
 ```kotlin
 plugins {
-    id("com.smushytaco.properties.settings") version "1.0.0"
+    id("com.smushytaco.properties.settings") version "1.0.1"
 }
 
 val repoUsername = props.fetch("REPO_USERNAME").get()
@@ -103,7 +103,7 @@ But now the build script owns the file I/O, parser setup, missing-file handling,
 
 ```kotlin
 plugins {
-    id("com.smushytaco.properties") version "1.0.0"
+    id("com.smushytaco.properties") version "1.0.1"
 }
 
 val apiKey = props.fetch("API_KEY", "application.properties")
@@ -117,10 +117,10 @@ The plugin handles the Gradle integration while Java's built-in `java.util.Prope
 
 The same plugin artifact provides two Gradle entry points:
 
-| Where you need properties values | Plugin ID |
-|----------------------------------|-----------|
-| `build.gradle.kts` | `com.smushytaco.properties` |
-| `settings.gradle.kts` | `com.smushytaco.properties.settings` |
+| Where you need properties values | Plugin ID                            |
+|----------------------------------|--------------------------------------|
+| `build.gradle.kts`               | `com.smushytaco.properties`          |
+| `settings.gradle.kts`            | `com.smushytaco.properties.settings` |
 
 Both expose the same `props.fetch(...)` API.
 
@@ -205,7 +205,7 @@ Apply `com.smushytaco.properties` when you need file-backed properties from `bui
 
 ```kotlin
 plugins {
-    id("com.smushytaco.properties") version "1.0.0"
+    id("com.smushytaco.properties") version "1.0.1"
 }
 
 val apiKey = props.fetch("API_KEY").get()
@@ -235,7 +235,7 @@ Apply `com.smushytaco.properties.settings` when you need values during settings 
 
 ```kotlin
 plugins {
-    id("com.smushytaco.properties.settings") version "1.0.0"
+    id("com.smushytaco.properties.settings") version "1.0.1"
 }
 
 val repoUsername = props.fetch("REPO_USERNAME").get()
